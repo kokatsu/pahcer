@@ -39,6 +39,7 @@ enum Lang {
     Cpp,
     Python,
     Go,
+    D,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -103,6 +104,8 @@ fn get_run_step_settings(args: &InitArgs) -> &str {
         (Lang::Python, false) => include_str!("./settings/linux/python.toml"),
         (Lang::Go, true) => include_str!("./settings/linux/go_interactive.toml"),
         (Lang::Go, false) => include_str!("./settings/linux/go.toml"),
+        (Lang::D, true) => include_str!("./settings/linux/d_interactive.toml"),
+        (Lang::D, false) => include_str!("./settings/linux/d.toml"),
     }
 }
 
@@ -117,6 +120,8 @@ fn get_run_step_settings(args: &InitArgs) -> &str {
         (Lang::Python, false) => include_str!("./settings/macos/python.toml"),
         (Lang::Go, true) => include_str!("./settings/macos/go_interactive.toml"),
         (Lang::Go, false) => include_str!("./settings/macos/go.toml"),
+        (Lang::D, true) => include_str!("./settings/macos/d_interactive.toml"),
+        (Lang::D, false) => include_str!("./settings/macos/d.toml"),
     }
 }
 
@@ -131,6 +136,8 @@ fn get_run_step_settings(args: &InitArgs) -> &str {
         (Lang::Python, false) => include_str!("./settings/windows/python.toml"),
         (Lang::Go, true) => include_str!("./settings/windows/go_interactive.toml"),
         (Lang::Go, false) => include_str!("./settings/windows/go.toml"),
+        (Lang::D, true) => include_str!("./settings/windows/d_interactive.toml"),
+        (Lang::D, false) => include_str!("./settings/windows/d.toml"),
     }
 }
 
