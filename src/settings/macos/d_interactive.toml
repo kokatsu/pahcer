@@ -4,8 +4,8 @@
 
 # Compile the user's program
 [[test.compile_steps]]
-program = "dmd"
-args = ["-O", "-release", "-inline", "-boundscheck=off", "-of=a.out", "main.d"]
+program = "ldc2"
+args = ["-O", "-release", "-boundscheck=off", "-of=a.out", "main.d"]
 
 # On macOS, there’s a possibility of SIGKILL or other issues occurring,
 # so it’s better to build the tester in advance
